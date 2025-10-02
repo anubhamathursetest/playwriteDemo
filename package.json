@@ -1,0 +1,23 @@
+{
+  "name": "playwritedemo",
+  "version": "1.0.0",
+  "description": "For playwriteDemo",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anubhamathursetest/playwriteDemo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/anubhamathursetest/playwriteDemo/issues"
+  },
+  "homepage": "https://github.com/anubhamathursetest/playwriteDemo#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.55.1",
+    "@types/node": "^24.6.2"
+  }
+}
